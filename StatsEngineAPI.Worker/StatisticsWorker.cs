@@ -37,6 +37,9 @@ namespace StatsEngineAPI.Worker
             {
                 _logger.LogInformation("Iniciando processo de coleta de estatisticas");
 
+                using var timer = new PeriodicTimer(
+                TimeSpan.FromMinutes(10));
+
                 await ExecuteStatisticCollectionData(stoppingToken);
 
                 while (!stoppingToken.IsCancellationRequested)

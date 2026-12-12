@@ -72,6 +72,7 @@ namespace StatsEngineAPI
 
             //BackgoundServices / Workers
             builder.Services.AddHostedService<DailyMarketDataWorker>();
+            builder.Services.AddHostedService<StatisticsWorker>();
 
 
 
