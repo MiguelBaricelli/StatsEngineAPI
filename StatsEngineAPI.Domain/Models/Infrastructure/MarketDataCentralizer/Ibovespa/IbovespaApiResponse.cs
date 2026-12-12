@@ -8,7 +8,8 @@ namespace StatsEngineAPI.Domain.Models.Infrastructure.MarketDataCentralizer.Ibov
 {
     public class IbovespaApiResponse
     {
-        public List<IbovespaResponseModel> Results { get; set; }
+        public Guid Id { get; set; } = Guid.NewGuid();
+        public List<IbovespaResponseModel> Results { get; set; } = [];
         public DateTime RequestedAt { get; set; }
     }
 
